@@ -1,0 +1,64 @@
+[
+  {
+    "job_title": "Lead Python Developer",
+    "company": "Fission Labs",
+    "company_domain": "fissionlabs.com",
+    "company_url": "https://fissionlabs.com",
+    "location": "Hyderabad, Telangana",
+    "description": "**About Us:**\n\nHeadquartered in Sunnyvale, with offices in Dallas & Hyderabad, Fission Labs is a leading software development company, specializing in crafting flexible, agile, and scalable solutions that propel businesses forward. With a comprehensive range of services, including product development, cloud engineering, big data analytics, QA, DevOps consulting, and AI/ML solutions, we empower clients to achieve sustainable digital transformation that aligns seamlessly with their business goals.\n\n**Fission Labs Website:**\n\nhttps://www.fissionlabs.com/\n\n**Work Location: Hyderabad**\n\n**Notice Period: Immediate to 30 Days**\n\n**Role Overview:**\n\nOmada is on a mission to build next-gen intelligent systems that integrate real-time APIs, cloud-native infrastructure, and external AI capabilities. We\u2019re looking for a skilled Python Engineer with deep knowledge of FastAPI, AWS, and practical experience working with GenAI APIs and data pipelines.\n\n**Key Responsibilities**\n\n**Backend & API Development**\n\n\u25cf Design, develop, and maintain robust REST APIs using FastAPI and Python.\n\n\u25cf Build scalable microservices integrated with AWS services: Lambda, EC2, EKS, API Gateway, DynamoDB, S3.\n\n\u25cf Implement workflow automation and event-driven pipelines using tools like Step Functions, SQS, SNS.\n\n\u25cf Build real-time and streaming APIs using WebSockets or Kinesis where required.\n\n\u25cf\n**Integrate with external GenAI APIs like:**\n\n1. OpenAI (ChatGPT APIs)\n\n2. Google Gemini APIs\n\n3. Other third-party AI/ML APIs or services\n\n\u25cf Design and implement web crawlers or integrate with crawling frameworks/tools to extract and process structured/unstructured data.\n\n**Required Skills**\n\n\u25cf\n**7-9 years**\nof backend development experience with strong skills in Python.\n\n\u25cf Production-level experience using FastAPI.\n\n\u25cf Strong expertise in AWS services, especially:\n\n\u25cf Lambda, EC2, EKS, API Gateway, Step Functions, DynamoDB, S3, SNS/SQS\n\n\u25cf\n**Hands-on experience calling and handling responses from:**\n\n1. ChatGPT APIs (OpenAI)\n\n2. Google Gemini APIs\n\n\u25cf Familiarity with writing or integrating web crawlers (e.g., BeautifulSoup, Playwright, Scrapy).\n\n\u25cf Experience with Git and GitHub, including branching strategies, pull requests, and code reviews.\n\n\u25cf Comfortable working independently in a fast-paced startup environment.\n\n\u25cf Previous work experience on Chat Agents\n\n**Preferred Qualifications**\n\n\u25cf Bachelor\u2019s degree in Computer Science, Engineering, or a related field.\n\n\u25cf Familiarity with NoSQL and relational databases (DynamoDB, PostgreSQL, etc.).\n\n\u25cf Experience in CI/CD workflows, Docker, and Kubernetes.\n\n\u25cf Bonus: Exposure to distributed data processing frameworks like Apache Beam or Spark.\n\n\u25cf Bonus: Prior experience integrating with external data and media APIs.\n\n**Why Join Omada**\n\n\u25cf Build API-first systems integrated with the latest AI and cloud technologies.\n\n\u25cf Help shape scalable, real-time backend architecture in a greenfield product.\n\n\u25cf Work with a modern Python + AWS + GenAI stack.",
+    "hiring_team_contacts": [
+      {
+        "name": "Avipsa Panda",
+        "first_name": "Avipsa",
+        "role": "",
+        "linkedin_url": "https://www.linkedin.com/in/avipsapanda/",
+        "email": null
+      }
+    ],
+    "emails": [
+      "fissionlabs.com@fissionlabs.com",
+      "info@fissionlabs.com",
+      "careers@fissionlabs.com",
+      "fissionlabs.comhq@fissionlabs.com",
+      "forminfo@fissionlabs.com",
+      "fissionlabs.comreviews@fissionlabs.com"
+    ],
+    "valid_emails": [
+      "info@fissionlabs.com",
+      "careers@fissionlabs.com"
+    ],
+    "personalized_emails": [
+      {
+        "recipients": [
+          "info@fissionlabs.com",
+          "careers@fissionlabs.com"
+        ],
+        "email_content": "Subject: Unlocking Next-Gen Intelligent Systems with Python Expertise\n\nDear Avipsa,\n\nI'm excited to apply for the Lead Python Developer role at Fission Labs, where I can leverage my Python skills to craft innovative solutions. With experience working remotely and a strong background in Python development, I'm confident in my ability to contribute to Omada's mission. I'm particularly drawn to the role's focus on integrating real-time APIs, cloud-native infrastructure, and external AI capabilities.\n\nAs a seasoned Python and Django Developer with experience in JavaScript, MySQL, and MongoDB, I'm well-versed in designing and developing robust REST APIs. I'm eager to explore the possibilities of FastAPI and AWS services, and I'm impressed by Fission Labs' commitment to empowering clients through sustainable digital transformation.\n\nI'd love to discuss how my skills align with the role's requirements. Please feel free to contact me to schedule a conversation.\n\nBest regards,\nVihit Khetle"
+      }
+    ]
+  },
+  {
+    "job_title": "Product Developer, Principal Sr -Python",
+    "company": "Epicor",
+    "company_domain": "epicor.com",
+    "company_url": "https://epicor.com",
+    "location": "Bengaluru, Karnataka",
+    "description": "We\u2019re looking for a fantastic Principal Python Developer to join our growing team. If you\u2019re passionate and deeply curious about finding solutions to new challenges and perfecting the design of our visionary Epicor product suite, you could be the perfect fit for this role.\n  \n  \nWe\u2019re seeking a candidate who has experience in developing solutions using Python, Django, Java and Android Studio\n  \n  \nDoes this sound like you? Good, keep reading!\n  \n  \n**What You Will Do**\n\n- It\u2019s all in the name. Design and develop our software products to make them the best in the industry.\n- Dream up and build new applications. Get creative and focus on solving problems for our customers.\n- Write, test, and deploy code using established standards and procedures.\n- Stay on track by following best practices and established processes for large, complex projects.\n- Maintain, refine, and troubleshoot challenges with existing software to make sure it\u2019s up to code (see what we did there?)\n- Brings innovation, emerging technology, and industry specific functionality to the\n\nCompany/product in accordance with outside trends and customer feedback\n  \n  \n**What You Will Need To Succeed**\n\n- 14+ Years of experience.\n- Sound experience in designing and developing Enterprise level Applications.\n- Strong understanding of Cloud architecture.\n- Collaborative team player with excellent communication skills.\n- Passionate about mentoring and coaching engineers.\n- Excellent problem-solving skills.\n- Hands on, loves coding and well-organized with high attention to detail, and an obsession with quality.\n- Expertise in Python, Django, ORM, JavaScript OR Java programming\n- Good knowledge of DB queries and optimization.\n- Good Knowledge on OOPS concepts and Solid Principles.\n\n**About Epicor**\nAt Epicor, we\u2019re truly a team. Join 5,000 talented professionals in creating a world of better business through data, AI, and cognitive ERP. We help businesses stay future-ready by connecting people, processes, and technology. From software engineers who command the latest AI technology to business development reps who help us seize new opportunities, the work we do matters. Together, Epicor employees are creating a more resilient global supply chain.\n  \n  \n**We\u2019re Proactive, Proud, Partners.**\nWhatever your career journey, we\u2019ll help you find the right path. Through our training courses, mentorship, and continuous support, you\u2019ll get everything you need to thrive. At Epicor, your success is our success. And that success really matters, because we\u2019re the essential partners for the world\u2019s most essential businesses\u2014the hardworking companies who make, move, and sell the things the world needs.\n  \n  \n**Competitive Pay & Benefits**\n\n- Health and Wellness: Comprehensive health and wellness benefits designed to support your overall well-being.\n- Internal Mobility: Opportunities for mentorship, continuing education, and focused career goal setting, with 25% of positions filled internally.\n- Career Development: Free LinkedIn Learning licenses for everyone, along with our Mentoring Program to boost your personal development.\n- Education Support: Geographically specific programs to balance the cost of education with the benefits of continued learning and personal development.\n- Inclusive Workplace: Collaborate with a diverse team in an inclusive, global workplace that fosters innovation and celebrates partnership.\n- Work-Life Balance: Policies built on mutual trust and support, encouraging time off to rest, recharge, and reconnect.\n- Global Mobility: Comprehensive support for international relocations and permanent residency processes.\n\n**Equal Opportunities and Accommodations Statement**\n  \n  \nEpicor is committed to creating a workplace and global community where inclusion is valued; where you bring the whole and real you\u2014that\u2019s who we\u2019re interested in. If you have interest in this or any role- but your experience doesn\u2019t match every qualification of the job description, that\u2019s okay- consider applying regardless.\n  \n  \nWe are an equal-opportunity employer.\n  \n  \n**Recruiter**\nSmitha Machaiah",
+    "hiring_team_contacts": [
+      {
+        "name": "Brandy R.",
+        "first_name": "Brandy",
+        "role": "\ud83d\udfe2\ud83d\udfe1\ud83d\udd35/\ud83d\udd34 Talent Branding & Candidate Experience at Epicor",
+        "linkedin_url": "https://www.linkedin.com/in/brandydreeves/",
+        "email": null
+      }
+    ],
+    "emails": [
+      "recruiting@epicor.com",
+      "epicor.com@epicor.com",
+      "info@epicor.com"
+    ],
+    "valid_emails": [],
+    "personalized_emails": []
+  }
+]
